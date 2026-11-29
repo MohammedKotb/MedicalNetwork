@@ -1,0 +1,39 @@
+{
+  "id": "./index.html",
+  "name": "دليل الشبكة الطبية | Medical Network 7-2026",
+  "short_name": "الشبكة الطبية",
+  "description": "دليل مقدمي الخدمات الطبية (المستشفيات، العيادات، الصيدليات، معامل التحاليل ومراكز الأشعة) - إصدار يوليو 2026",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5F8FB",
+  "theme_color": "#0F766E",
+  "categories": [
+    "medical",
+    "health",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
